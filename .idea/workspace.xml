@@ -4,11 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Environment/Hierarchy/GeneratedFilesCacheKey/Timestamp/@EntryValue" value="44" type="long" />
+    <option name="/Default/Environment/UserInterface/HierarchyView/ViewStyle/@EntryValue" value="SuperTypes" type="string" />
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
   </component>
-  <component name="CMakePresetLoader"><![CDATA[{
-  "useNewFormat": true
-}]]></component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
   <component name="CMakeProjectFlavorService">
     <option name="flavorId" value="CMakePlainProjectFlavor" />
   </component>
@@ -20,13 +22,47 @@
       <config projectName="untitled" targetName="untitled" />
     </generated>
   </component>
-  <component name="CMakeSettings">
+  <component name="CMakeSettings" AUTO_RELOAD="true">
     <configurations>
-      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+      <configuration PROFILE_NAME="Debug-Visual Studio" ENABLED="true" CONFIG_NAME="Debug" TOOLCHAIN_NAME="Visual Studio" GENERATION_OPTIONS="-DCMAKE_TOOLCHAIN_FILE=C:/Users/grand/vcpkg/scripts/buildsystems/vcpkg.cmake" />
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d9a9fa19-324b-42c1-b558-4e1e1d23fdc2" name="Changes" comment="" />
+    <list default="true" id="d9a9fa19-324b-42c1-b558-4e1e1d23fdc2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Databases/cornerDepth5V1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/array_1d.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/array_1d.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/array_3d.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/array_3d.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bitboard.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bitboard.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bits/stdc++.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/genric_cube.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/genric_cube.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/Math.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/Math.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/cornerdb.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/cornerdb.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/cornerpatterndatabase.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/cornerpatterndatabase.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/nibblearray.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/nibblearray.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/patterndatabase.h.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/patterndatabase.h.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/patternbadatabases/premutationindexer.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scanner/Scanner.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scanner/Scanner.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/solvers/bfssolver.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/solvers/bfssolver.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/solvers/dfssolver.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/solvers/dfssolver.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/solvers/iddfs.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/solvers/iddfs.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/main.cpp" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -35,12 +71,30 @@
   <component name="ClangdSettings">
     <option name="formatViaClangd" value="false" />
   </component>
-  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug-Visual Studio" />
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;grandhigowthamramsai&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/grandhigowthamramsai/untitled.git&quot;,
+    &quot;accountId&quot;: &quot;1483673f-b4e0-42dd-a182-b95b3ad5589c&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/array_1d.h" root0="FORCE_HIGHLIGHTING" />
+  </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="2plT6NNP" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectApplicationVersion">
     <option name="ide" value="CLion" />
@@ -48,10 +102,10 @@
     <option name="minorVersion" value="2.2" />
     <option name="productBranch" value="Classic" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3JDfJxQnyRRKw4wPxd73xv6quME" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -60,45 +114,78 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "CMake Application.untitled.executor": "Run",
+    "CMake Debug.untitled.executor": "Debug",
     "CidrDebugProfileConversion": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.RadMigrateCodeStyle": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "C:/Users/grand/CLionProjects/untitled/main.cpp",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "CMakeSettings"
   }
 }]]></component>
-  <component name="RunManager">
-    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\grand\CLionProjects\untitled" />
+    </key>
+  </component>
+  <component name="RunManager" selected="CMake Application.untitled">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="untitled" type="CMakeListConfigurationType" factoryName="CMakeListConfigurationFactory" temporary="true">
+      <method v="2" />
+    </configuration>
+    <configuration name="untitled" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="untitled" TARGET_NAME="untitled" CONFIG_NAME="Debug-Visual Studio" RUN_TARGET_PROJECT_NAME="untitled" RUN_TARGET_NAME="untitled">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
-    <configuration name="untitled" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="untitled" TARGET_NAME="untitled" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="untitled" RUN_TARGET_NAME="untitled">
-      <method v="2">
-        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
-      </method>
-    </configuration>
+    <list>
+      <item itemvalue="CMake Application.untitled" />
+      <item itemvalue="CMake Debug.untitled" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="CMake Debug.untitled" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SelectedDebugProfileService"><![CDATA[{
   "profileIdByStamp": [
     {
       "first": {
+        "##RUN_CONFIGURATION##": "CMake Debug.untitled",
+        "cmake": "CMakeBuildProfile:Debug-Visual Studio"
+      },
+      "second": "fa2daa4b-d0bb-4726-a5c0-d2ae3644198a"
+    },
+    {
+      "first": {
         "##RUN_CONFIGURATION##": "CMake Application.untitled",
-        "cmake": "CMakeBuildProfile:Debug"
+        "cmake": "CMakeBuildProfile:Debug-Visual Studio"
       },
       "second": "fa2daa4b-d0bb-4726-a5c0-d2ae3644198a"
     }
   ],
-  "modificationCount": 2
+  "modificationCount": 6
 }]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -118,5 +205,39 @@
     <isAutomaticFoundErrors value="true" />
     <isAutomaticReloadCMake value="true" />
     <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/array_1d.h</url>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/genric_cube.h</url>
+          <line>57</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/genric_cube.cpp</url>
+          <line>8</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/patternbadatabases/patterndatabase.h.h</url>
+          <line>28</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/main.cpp</url>
+          <line>1</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>
