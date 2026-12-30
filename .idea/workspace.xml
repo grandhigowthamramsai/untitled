@@ -28,41 +28,7 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d9a9fa19-324b-42c1-b558-4e1e1d23fdc2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Databases/cornerDepth5V1.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/array_1d.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/array_1d.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/array_3d.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/array_3d.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bitboard.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bitboard.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bits/stdc++.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/genric_cube.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/genric_cube.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/Math.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/Math.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/cornerdb.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/cornerdb.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/cornerpatterndatabase.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/cornerpatterndatabase.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/nibblearray.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/nibblearray.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/patterndatabase.h.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/patterndatabase.h.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/patternbadatabases/premutationindexer.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scanner/Scanner.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scanner/Scanner.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/solvers/bfssolver.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/solvers/bfssolver.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/solvers/dfssolver.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/solvers/dfssolver.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/solvers/iddfs.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/solvers/iddfs.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/main.cpp" afterDir="false" />
-    </list>
+    <list default="true" id="d9a9fa19-324b-42c1-b558-4e1e1d23fdc2" name="Changes" comment="last commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -205,6 +171,10 @@
     <isAutomaticFoundErrors value="true" />
     <isAutomaticReloadCMake value="true" />
     <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="last commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="last commit" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
